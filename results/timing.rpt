@@ -1,0 +1,1051 @@
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -max_paths 10
+Design : accel_top
+Version: W-2024.09
+Date   : Tue Nov 24 23:04:35 2026
+****************************************
+
+ # A fanout number of 1000 was used for high fanout net computations.
+
+Operating Conditions: PVT_0P7V_25C   Library: asap7sc7p5t_AO_RVT_TT_nldm_211120
+Wire Load Model Mode: top
+
+  Startpoint: g_core[1].u_core/u_mxu/b0_reg[201]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: g_core[1].u_core/u_mxu/prod1_reg[2][12][21]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  g_core[1].u_core/u_mxu/b0_reg[201]/CLK (DFFHQNx1_ASAP7_75t_R)
+                                                          0.00       0.00 r
+  g_core[1].u_core/u_mxu/b0_reg[201]/QN (DFFHQNx1_ASAP7_75t_R)
+                                                         79.10      79.10 f
+  g_core[1].u_core/u_mxu/U68105/Y (OR3x1_ASAP7_75t_R)    39.69     118.79 f
+  g_core[1].u_core/u_mxu/U68106/Y (OR3x4_ASAP7_75t_R)    66.10     184.89 f
+  g_core[1].u_core/u_mxu/U3486/Y (INVx2_ASAP7_75t_R)     15.43     200.32 r
+  g_core[1].u_core/u_mxu/U3840/Y (NOR2x1_ASAP7_75t_R)    39.13     239.45 f
+  g_core[1].u_core/u_mxu/U3366/Y (INVx3_ASAP7_75t_R)     63.89     303.34 r
+  g_core[1].u_core/u_mxu/U146204/Y (NOR2x1_ASAP7_75t_R)
+                                                         31.22     334.56 f
+  g_core[1].u_core/u_mxu/mult_x_25956/U67/CON (FAx1_ASAP7_75t_R)
+                                                         39.46     374.02 r
+  g_core[1].u_core/u_mxu/mult_x_25956/U67/SN (FAx1_ASAP7_75t_R)
+                                                         28.88     402.90 f
+  g_core[1].u_core/u_mxu/mult_x_25956/U65/CON (FAx1_ASAP7_75t_R)
+                                                         37.11     440.01 r
+  g_core[1].u_core/u_mxu/mult_x_25956/U58/SN (FAx1_ASAP7_75t_R)
+                                                         71.46     511.48 f
+  g_core[1].u_core/u_mxu/mult_x_25956/U57/CON (FAx1_ASAP7_75t_R)
+                                                         41.81     553.28 r
+  g_core[1].u_core/u_mxu/mult_x_25956/U57/SN (FAx1_ASAP7_75t_R)
+                                                         29.27     582.55 f
+  g_core[1].u_core/u_mxu/mult_x_25956/U20/CON (FAx1_ASAP7_75t_R)
+                                                         30.48     613.02 r
+  g_core[1].u_core/u_mxu/U146189/Y (INVx1_ASAP7_75t_R)
+                                                         18.32     631.34 f
+  g_core[1].u_core/u_mxu/mult_x_25956/U17/CON (FAx1_ASAP7_75t_R)
+                                                         22.29     653.63 r
+  g_core[1].u_core/u_mxu/U146188/Y (INVx1_ASAP7_75t_R)
+                                                         18.08     671.71 f
+  g_core[1].u_core/u_mxu/mult_x_25956/U14/CON (FAx1_ASAP7_75t_R)
+                                                         22.19     693.90 r
+  g_core[1].u_core/u_mxu/U146187/Y (INVx1_ASAP7_75t_R)
+                                                         18.11     712.01 f
+  g_core[1].u_core/u_mxu/mult_x_25956/U11/CON (FAx1_ASAP7_75t_R)
+                                                         29.33     741.34 r
+  g_core[1].u_core/u_mxu/mult_x_25956/U8/CON (FAx1_ASAP7_75t_R)
+                                                         32.68     774.02 f
+  g_core[1].u_core/u_mxu/mult_x_25956/U7/CON (FAx1_ASAP7_75t_R)
+                                                         35.95     809.97 r
+  g_core[1].u_core/u_mxu/mult_x_25956/U5/CON (FAx1_ASAP7_75t_R)
+                                                         25.94     835.91 f
+  g_core[1].u_core/u_mxu/U122035/Y (INVx1_ASAP7_75t_R)
+                                                         25.33     861.24 r
+  g_core[1].u_core/u_mxu/U122036/Y (NAND2x2_ASAP7_75t_R)
+                                                         22.85     884.09 f
+  g_core[1].u_core/u_mxu/U122037/Y (NAND2x1_ASAP7_75t_R)
+                                                         28.68     912.76 r
+  g_core[1].u_core/u_mxu/U122038/Y (XOR2x1_ASAP7_75t_R)
+                                                         17.21     929.98 f
+  g_core[1].u_core/u_mxu/U122039/Y (INVx1_ASAP7_75t_R)
+                                                         13.66     943.64 r
+  g_core[1].u_core/u_mxu/U122046/Y (AND4x1_ASAP7_75t_R)
+                                                         28.30     971.93 r
+  g_core[1].u_core/u_mxu/U122057/Y (AND4x1_ASAP7_75t_R)
+                                                         30.75    1002.68 r
+  g_core[1].u_core/u_mxu/U122063/Y (AO31x2_ASAP7_75t_R)
+                                                         22.05    1024.73 r
+  g_core[1].u_core/u_mxu/U122064/Y (OR4x1_ASAP7_75t_R)
+                                                         20.32    1045.05 r
+  g_core[1].u_core/u_mxu/U122070/Y (OR2x2_ASAP7_75t_R)
+                                                         29.99    1075.04 r
+  g_core[1].u_core/u_mxu/U122071/Y (NOR2x2_ASAP7_75t_R)
+                                                         25.36    1100.40 f
+  g_core[1].u_core/u_mxu/U184473/Y (INVx1_ASAP7_75t_R)
+                                                         28.76    1129.15 r
+  g_core[1].u_core/u_mxu/U184481/Y (OA22x2_ASAP7_75t_R)
+                                                         27.72    1156.87 r
+  g_core[1].u_core/u_mxu/prod1_reg[2][12][21]/D (DFFHQNx1_ASAP7_75t_R)
+                                                          0.00    1156.87 r
+  data arrival time                                               1156.87
+
+  clock clk (rise edge)                                1200.00    1200.00
+  clock network delay (ideal)                             0.00    1200.00
+  clock uncertainty                                     -24.00    1176.00
+  g_core[1].u_core/u_mxu/prod1_reg[2][12][21]/CLK (DFFHQNx1_ASAP7_75t_R)
+                                                          0.00    1176.00 r
+  library setup time                                    -19.12    1156.88
+  data required time                                              1156.88
+  --------------------------------------------------------------------------
+  data required time                                              1156.88
+  data arrival time                                              -1156.87
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.00
+
+
+  Startpoint: g_core[3].u_core/u_mxu/mid2_reg[3][12][xb][9]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: g_core[3].u_core/u_mxu/areg_reg[0][7][405]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  g_core[3].u_core/u_mxu/mid2_reg[3][12][xb][9]/CLK (DFFHQNx1_ASAP7_75t_R)
+                                                          0.00 #     0.00 r
+  g_core[3].u_core/u_mxu/mid2_reg[3][12][xb][9]/QN (DFFHQNx1_ASAP7_75t_R)
+                                                         55.45      55.45 f
+  g_core[3].u_core/u_mxu/U41118/Y (INVx1_ASAP7_75t_R)    21.49      76.94 r
+  g_core[3].u_core/u_mxu/U41119/Y (NOR2x1_ASAP7_75t_R)
+                                                         18.13      95.07 f
+  g_core[3].u_core/u_mxu/U41127/Y (OAI21x1_ASAP7_75t_R)
+                                                         23.70     118.77 r
+  g_core[3].u_core/u_mxu/U41131/Y (AOI21x1_ASAP7_75t_R)
+                                                         23.16     141.93 f
+  g_core[3].u_core/u_mxu/U41139/Y (OAI21x1_ASAP7_75t_R)
+                                                         18.80     160.73 r
+  g_core[3].u_core/u_mxu/U41140/Y (AOI21x1_ASAP7_75t_R)
+                                                         10.36     171.08 f
+  g_core[3].u_core/u_mxu/U365/Y (BUFx2_ASAP7_75t_R)      38.04     209.12 f
+  g_core[3].u_core/u_mxu/U41265/Y (OAI21x1_ASAP7_75t_R)
+                                                         18.89     228.01 r
+  g_core[3].u_core/u_mxu/U496/Y (XNOR2x2_ASAP7_75t_R)    45.44     273.45 f
+  g_core[3].u_core/u_mxu/U41278/Y (NOR2x1_ASAP7_75t_R)
+                                                         17.59     291.04 r
+  g_core[3].u_core/u_mxu/U41300/Y (NAND2x1_ASAP7_75t_R)
+                                                         16.72     307.76 f
+  g_core[3].u_core/u_mxu/U41301/Y (NOR2x1_ASAP7_75t_R)
+                                                         32.79     340.55 r
+  g_core[3].u_core/u_mxu/U41390/Y (AND2x2_ASAP7_75t_R)
+                                                         32.04     372.59 r
+  g_core[3].u_core/u_mxu/U41391/Y (INVx1_ASAP7_75t_R)    14.01     386.60 f
+  g_core[3].u_core/u_mxu/U41392/Y (OR2x2_ASAP7_75t_R)    27.23     413.83 f
+  g_core[3].u_core/u_mxu/U41393/Y (INVx1_ASAP7_75t_R)    13.77     427.60 r
+  g_core[3].u_core/u_mxu/U69358/Y (AO21x1_ASAP7_75t_R)
+                                                         20.19     447.79 r
+  g_core[3].u_core/u_mxu/U69369/Y (AOI211x1_ASAP7_75t_R)
+                                                         53.97     501.76 f
+  g_core[3].u_core/u_mxu/U137792/Y (INVx2_ASAP7_75t_R)
+                                                         32.26     534.02 r
+  g_core[3].u_core/u_mxu/U137793/Y (NOR2x1_ASAP7_75t_R)
+                                                         54.66     588.68 f
+  g_core[3].u_core/u_mxu/U137817/Y (INVx1_ASAP7_75t_R)
+                                                         56.11     644.79 r
+  g_core[3].u_core/u_mxu/U137819/Y (OAI22x1_ASAP7_75t_R)
+                                                         23.43     668.23 f
+  g_core[3].u_core/u_mxu/U137824/Y (NOR2x1_ASAP7_75t_R)
+                                                         18.71     686.93 r
+  g_core[3].u_core/u_mxu/U138008/Y (AND2x2_ASAP7_75t_R)
+                                                         21.37     708.30 r
+  g_core[3].u_core/u_mxu/U138009/Y (AO21x1_ASAP7_75t_R)
+                                                         21.57     729.87 r
+  g_core[3].u_core/u_mxu/U138010/Y (NOR2x1_ASAP7_75t_R)
+                                                         14.85     744.72 f
+  g_core[3].u_core/u_mxu/U138013/Y (NOR3x1_ASAP7_75t_R)
+                                                         19.85     764.57 r
+  g_core[3].u_core/u_mxu/U138020/Y (NOR2x1_ASAP7_75t_R)
+                                                         22.10     786.67 f
+  g_core[3].u_core/u_mxu/U138034/Y (NAND2x1_ASAP7_75t_R)
+                                                         25.49     812.15 r
+  g_core[3].u_core/u_mxu/U138035/Y (NOR2x1_ASAP7_75t_R)
+                                                         15.29     827.44 f
+  g_core[3].u_core/u_mxu/U138036/Y (NAND2x1_ASAP7_75t_R)
+                                                         15.68     843.12 r
+  g_core[3].u_core/u_mxu/U138126/Y (NOR2x1_ASAP7_75t_R)
+                                                         15.26     858.38 f
+  g_core[3].u_core/u_mxu/U138127/Y (NAND2x1_ASAP7_75t_R)
+                                                         13.93     872.31 r
+  g_core[3].u_core/u_mxu/U138128/Y (INVx2_ASAP7_75t_R)
+                                                         14.71     887.03 f
+  g_core[3].u_core/u_mxu/U138154/Y (NAND2x1_ASAP7_75t_R)
+                                                         21.26     908.29 r
+  g_core[3].u_core/u_mxu/U138155/Y (OR2x2_ASAP7_75t_R)
+                                                         27.23     935.53 r
+  g_core[3].u_core/u_mxu/U138156/Y (INVx1_ASAP7_75t_R)
+                                                         13.13     948.66 f
+  g_core[3].u_core/u_mxu/U138164/Y (XOR2x2_ASAP7_75t_R)
+                                                         38.29     986.95 r
+  g_core[3].u_core/u_mxu/U138165/Y (INVx1_ASAP7_75t_R)
+                                                         11.69     998.64 f
+  g_core[3].u_core/u_mxu/U138168/Y (NOR3x1_ASAP7_75t_R)
+                                                         12.66    1011.30 r
+  g_core[3].u_core/u_mxu/U138169/Y (AND2x2_ASAP7_75t_R)
+                                                         21.58    1032.87 r
+  g_core[3].u_core/u_mxu/U138183/Y (AOI21x1_ASAP7_75t_R)
+                                                         10.79    1043.67 f
+  g_core[3].u_core/u_mxu/U138189/Y (AND2x2_ASAP7_75t_R)
+                                                         43.50    1087.17 f
+  g_core[3].u_core/u_mxu/U1226/Y (INVx1_ASAP7_75t_R)     26.34    1113.50 r
+  g_core[3].u_core/u_mxu/U20640/Y (OAI22x1_ASAP7_75t_R)
+                                                         25.05    1138.55 f
+  g_core[3].u_core/u_mxu/U147582/Y (NAND2x1_ASAP7_75t_R)
+                                                         21.09    1159.64 r
+  g_core[3].u_core/u_mxu/areg_reg[0][7][405]/D (DFFHQNx1_ASAP7_75t_R)
+                                                          0.00    1159.64 r
+  data arrival time                                               1159.64
+
+  clock clk (rise edge)                                1200.00    1200.00
+  clock network delay (ideal)                             0.00    1200.00
+  clock uncertainty                                     -24.00    1176.00
+  g_core[3].u_core/u_mxu/areg_reg[0][7][405]/CLK (DFFHQNx1_ASAP7_75t_R)
+                                                          0.00    1176.00 r
+  library setup time                                    -16.36    1159.64
+  data required time                                              1159.64
+  --------------------------------------------------------------------------
+  data required time                                              1159.64
+  data arrival time                                              -1159.64
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.00
+
+
+  Startpoint: g_core[3].u_core/u_mxu/b0_reg[185]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: g_core[3].u_core/u_mxu/prod1_reg[2][11][21]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  g_core[3].u_core/u_mxu/b0_reg[185]/CLK (DFFHQNx1_ASAP7_75t_R)
+                                                          0.00       0.00 r
+  g_core[3].u_core/u_mxu/b0_reg[185]/QN (DFFHQNx1_ASAP7_75t_R)
+                                                         80.70      80.70 f
+  g_core[3].u_core/u_mxu/U3433/Y (NOR2x1_ASAP7_75t_R)    23.38     104.09 r
+  g_core[3].u_core/u_mxu/U3432/Y (NAND3x1_ASAP7_75t_R)
+                                                         12.40     116.49 f
+  g_core[3].u_core/u_mxu/U69231/Y (OR3x4_ASAP7_75t_R)    66.58     183.06 f
+  g_core[3].u_core/u_mxu/U69232/Y (NAND2x1_ASAP7_75t_R)
+                                                         16.81     199.87 r
+  g_core[3].u_core/u_mxu/U69233/Y (BUFx2_ASAP7_75t_R)    44.12     243.99 r
+  g_core[3].u_core/u_mxu/U69234/Y (INVx2_ASAP7_75t_R)    43.23     287.22 f
+  g_core[3].u_core/u_mxu/U3477/Y (INVx3_ASAP7_75t_R)     40.13     327.35 r
+  g_core[3].u_core/u_mxu/U3465/Y (NOR2x1_ASAP7_75t_R)    23.40     350.76 f
+  g_core[3].u_core/u_mxu/mult_x_25930/U82/CON (FAx1_ASAP7_75t_R)
+                                                         26.94     377.70 r
+  g_core[3].u_core/u_mxu/U149937/Y (INVx1_ASAP7_75t_R)
+                                                         17.19     394.89 f
+  g_core[3].u_core/u_mxu/mult_x_25930/U76/CON (FAx1_ASAP7_75t_R)
+                                                         29.01     423.90 r
+  g_core[3].u_core/u_mxu/mult_x_25930/U71/CON (FAx1_ASAP7_75t_R)
+                                                         33.62     457.52 f
+  g_core[3].u_core/u_mxu/mult_x_25930/U64/CON (FAx1_ASAP7_75t_R)
+                                                         36.39     493.91 r
+  g_core[3].u_core/u_mxu/mult_x_25930/U57/SN (FAx1_ASAP7_75t_R)
+                                                         72.06     565.97 f
+  g_core[3].u_core/u_mxu/mult_x_25930/U20/CON (FAx1_ASAP7_75t_R)
+                                                         30.48     596.44 r
+  g_core[3].u_core/u_mxu/U149935/Y (INVx1_ASAP7_75t_R)
+                                                         18.32     614.76 f
+  g_core[3].u_core/u_mxu/mult_x_25930/U17/CON (FAx1_ASAP7_75t_R)
+                                                         22.29     637.05 r
+  g_core[3].u_core/u_mxu/U149934/Y (INVx1_ASAP7_75t_R)
+                                                         18.07     655.12 f
+  g_core[3].u_core/u_mxu/mult_x_25930/U14/CON (FAx1_ASAP7_75t_R)
+                                                         22.19     677.31 r
+  g_core[3].u_core/u_mxu/U149933/Y (INVx1_ASAP7_75t_R)
+                                                         18.10     695.41 f
+  g_core[3].u_core/u_mxu/mult_x_25930/U11/CON (FAx1_ASAP7_75t_R)
+                                                         29.33     724.73 r
+  g_core[3].u_core/u_mxu/mult_x_25930/U8/CON (FAx1_ASAP7_75t_R)
+                                                         32.68     757.41 f
+  g_core[3].u_core/u_mxu/mult_x_25930/U7/CON (FAx1_ASAP7_75t_R)
+                                                         35.96     793.37 r
+  g_core[3].u_core/u_mxu/mult_x_25930/U5/CON (FAx1_ASAP7_75t_R)
+                                                         25.84     819.21 f
+  g_core[3].u_core/u_mxu/U124719/Y (INVx1_ASAP7_75t_R)
+                                                         25.32     844.53 r
+  g_core[3].u_core/u_mxu/U124720/Y (NAND2x2_ASAP7_75t_R)
+                                                         22.85     867.38 f
+  g_core[3].u_core/u_mxu/U124721/Y (NAND2x1_ASAP7_75t_R)
+                                                         28.20     895.58 r
+  g_core[3].u_core/u_mxu/U124722/Y (XOR2x1_ASAP7_75t_R)
+                                                         17.21     912.79 f
+  g_core[3].u_core/u_mxu/U18943/Y (INVx1_ASAP7_75t_R)    13.66     926.45 r
+  g_core[3].u_core/u_mxu/U124728/Y (AND4x1_ASAP7_75t_R)
+                                                         28.30     954.75 r
+  g_core[3].u_core/u_mxu/U124739/Y (AND4x1_ASAP7_75t_R)
+                                                         30.75     985.49 r
+  g_core[3].u_core/u_mxu/U124745/Y (AO31x2_ASAP7_75t_R)
+                                                         22.05    1007.54 r
+  g_core[3].u_core/u_mxu/U124746/Y (OR4x1_ASAP7_75t_R)
+                                                         20.32    1027.87 r
+  g_core[3].u_core/u_mxu/U124752/Y (OR2x2_ASAP7_75t_R)
+                                                         28.08    1055.95 r
+  g_core[3].u_core/u_mxu/U124753/Y (NOR2x1_ASAP7_75t_R)
+                                                         36.20    1092.15 f
+  g_core[3].u_core/u_mxu/U185947/Y (INVx1_ASAP7_75t_R)
+                                                         35.98    1128.13 r
+  g_core[3].u_core/u_mxu/U185956/Y (OA22x2_ASAP7_75t_R)
+                                                         28.75    1156.87 r
+  g_core[3].u_core/u_mxu/prod1_reg[2][11][21]/D (DFFHQNx1_ASAP7_75t_R)
+                                                          0.00    1156.87 r
+  data arrival time                                               1156.87
+
+  clock clk (rise edge)                                1200.00    1200.00
+  clock network delay (ideal)                             0.00    1200.00
+  clock uncertainty                                     -24.00    1176.00
+  g_core[3].u_core/u_mxu/prod1_reg[2][11][21]/CLK (DFFHQNx1_ASAP7_75t_R)
+                                                          0.00    1176.00 r
+  library setup time                                    -19.12    1156.88
+  data required time                                              1156.88
+  --------------------------------------------------------------------------
+  data required time                                              1156.88
+  data arrival time                                              -1156.87
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.00
+
+
+  Startpoint: g_core[1].u_core/u_mxu/b0_reg[188]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: g_core[1].u_core/u_mxu/prod1_reg[2][11][21]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  g_core[1].u_core/u_mxu/b0_reg[188]/CLK (DFFHQNx1_ASAP7_75t_R)
+                                                          0.00       0.00 r
+  g_core[1].u_core/u_mxu/b0_reg[188]/QN (DFFHQNx1_ASAP7_75t_R)
+                                                         50.63      50.63 f
+  g_core[1].u_core/u_mxu/U68108/Y (OR4x1_ASAP7_75t_R)    39.81      90.44 f
+  g_core[1].u_core/u_mxu/U68109/Y (OR3x1_ASAP7_75t_R)    28.99     119.43 f
+  g_core[1].u_core/u_mxu/U128/Y (OR3x2_ASAP7_75t_R)      62.19     181.63 f
+  g_core[1].u_core/u_mxu/U114/Y (NAND2x1_ASAP7_75t_R)    19.52     201.15 r
+  g_core[1].u_core/u_mxu/U145498/Y (INVx1_ASAP7_75t_R)
+                                                         38.79     239.93 f
+  g_core[1].u_core/u_mxu/U88/Y (INVx3_ASAP7_75t_R)       62.55     302.48 r
+  g_core[1].u_core/u_mxu/U6529/Y (NOR2x1_ASAP7_75t_R)    33.16     335.64 f
+  g_core[1].u_core/u_mxu/mult_x_25930/U67/CON (FAx1_ASAP7_75t_R)
+                                                         38.08     373.72 r
+  g_core[1].u_core/u_mxu/mult_x_25930/U67/SN (FAx1_ASAP7_75t_R)
+                                                         28.91     402.63 f
+  g_core[1].u_core/u_mxu/mult_x_25930/U65/CON (FAx1_ASAP7_75t_R)
+                                                         37.12     439.75 r
+  g_core[1].u_core/u_mxu/mult_x_25930/U58/SN (FAx1_ASAP7_75t_R)
+                                                         71.47     511.22 f
+  g_core[1].u_core/u_mxu/mult_x_25930/U57/CON (FAx1_ASAP7_75t_R)
+                                                         41.81     553.03 r
+  g_core[1].u_core/u_mxu/mult_x_25930/U57/SN (FAx1_ASAP7_75t_R)
+                                                         29.27     582.29 f
+  g_core[1].u_core/u_mxu/mult_x_25930/U20/CON (FAx1_ASAP7_75t_R)
+                                                         30.48     612.77 r
+  g_core[1].u_core/u_mxu/U146228/Y (INVx1_ASAP7_75t_R)
+                                                         18.32     631.09 f
+  g_core[1].u_core/u_mxu/mult_x_25930/U17/CON (FAx1_ASAP7_75t_R)
+                                                         22.29     653.37 r
+  g_core[1].u_core/u_mxu/U146227/Y (INVx1_ASAP7_75t_R)
+                                                         18.07     671.45 f
+  g_core[1].u_core/u_mxu/mult_x_25930/U14/CON (FAx1_ASAP7_75t_R)
+                                                         22.19     693.64 r
+  g_core[1].u_core/u_mxu/U146226/Y (INVx1_ASAP7_75t_R)
+                                                         18.11     711.75 f
+  g_core[1].u_core/u_mxu/mult_x_25930/U11/CON (FAx1_ASAP7_75t_R)
+                                                         29.33     741.08 r
+  g_core[1].u_core/u_mxu/mult_x_25930/U8/CON (FAx1_ASAP7_75t_R)
+                                                         32.69     773.76 f
+  g_core[1].u_core/u_mxu/mult_x_25930/U7/CON (FAx1_ASAP7_75t_R)
+                                                         35.95     809.72 r
+  g_core[1].u_core/u_mxu/mult_x_25930/U5/CON (FAx1_ASAP7_75t_R)
+                                                         25.94     835.65 f
+  g_core[1].u_core/u_mxu/U121991/Y (INVx1_ASAP7_75t_R)
+                                                         25.33     860.98 r
+  g_core[1].u_core/u_mxu/U121992/Y (NAND2x2_ASAP7_75t_R)
+                                                         22.85     883.83 f
+  g_core[1].u_core/u_mxu/U122000/Y (AND2x2_ASAP7_75t_R)
+                                                         29.13     912.96 f
+  g_core[1].u_core/u_mxu/U874/Y (XNOR2x2_ASAP7_75t_R)    28.72     941.69 r
+  g_core[1].u_core/u_mxu/U122001/Y (AND4x1_ASAP7_75t_R)
+                                                         30.34     972.03 r
+  g_core[1].u_core/u_mxu/U122012/Y (AND4x1_ASAP7_75t_R)
+                                                         30.65    1002.68 r
+  g_core[1].u_core/u_mxu/U122018/Y (AO31x2_ASAP7_75t_R)
+                                                         22.05    1024.73 r
+  g_core[1].u_core/u_mxu/U122019/Y (OR4x1_ASAP7_75t_R)
+                                                         20.32    1045.05 r
+  g_core[1].u_core/u_mxu/U122025/Y (OR2x2_ASAP7_75t_R)
+                                                         29.99    1075.04 r
+  g_core[1].u_core/u_mxu/U122026/Y (NOR2x2_ASAP7_75t_R)
+                                                         25.36    1100.40 f
+  g_core[1].u_core/u_mxu/U184504/Y (INVx1_ASAP7_75t_R)
+                                                         28.76    1129.15 r
+  g_core[1].u_core/u_mxu/U184513/Y (OA22x2_ASAP7_75t_R)
+                                                         27.72    1156.87 r
+  g_core[1].u_core/u_mxu/prod1_reg[2][11][21]/D (DFFHQNx1_ASAP7_75t_R)
+                                                          0.00    1156.87 r
+  data arrival time                                               1156.87
+
+  clock clk (rise edge)                                1200.00    1200.00
+  clock network delay (ideal)                             0.00    1200.00
+  clock uncertainty                                     -24.00    1176.00
+  g_core[1].u_core/u_mxu/prod1_reg[2][11][21]/CLK (DFFHQNx1_ASAP7_75t_R)
+                                                          0.00    1176.00 r
+  library setup time                                    -19.12    1156.88
+  data required time                                              1156.88
+  --------------------------------------------------------------------------
+  data required time                                              1156.88
+  data arrival time                                              -1156.87
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.00
+
+
+  Startpoint: g_core[0].u_core/u_mxu/mid2_reg[2][14][xb][9]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: g_core[0].u_core/u_mxu/areg_reg[0][6][464]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  g_core[0].u_core/u_mxu/mid2_reg[2][14][xb][9]/CLK (DFFHQNx1_ASAP7_75t_R)
+                                                          0.00 #     0.00 r
+  g_core[0].u_core/u_mxu/mid2_reg[2][14][xb][9]/QN (DFFHQNx1_ASAP7_75t_R)
+                                                         55.45      55.45 f
+  g_core[0].u_core/u_mxu/U27926/Y (INVx1_ASAP7_75t_R)    21.49      76.94 r
+  g_core[0].u_core/u_mxu/U27927/Y (NOR2x1_ASAP7_75t_R)
+                                                         18.13      95.07 f
+  g_core[0].u_core/u_mxu/U27935/Y (OAI21x1_ASAP7_75t_R)
+                                                         23.70     118.77 r
+  g_core[0].u_core/u_mxu/U27939/Y (AOI21x1_ASAP7_75t_R)
+                                                         23.16     141.93 f
+  g_core[0].u_core/u_mxu/U27947/Y (OAI21x1_ASAP7_75t_R)
+                                                         18.80     160.73 r
+  g_core[0].u_core/u_mxu/U27948/Y (AOI21x1_ASAP7_75t_R)
+                                                         10.78     171.50 f
+  g_core[0].u_core/u_mxu/U27949/Y (BUFx3_ASAP7_75t_R)    31.39     202.90 f
+  g_core[0].u_core/u_mxu/U28074/Y (OAI21x1_ASAP7_75t_R)
+                                                         16.68     219.58 r
+  g_core[0].u_core/u_mxu/U511/Y (XNOR2x2_ASAP7_75t_R)    44.96     264.54 f
+  g_core[0].u_core/u_mxu/U28087/Y (NOR2x1_ASAP7_75t_R)
+                                                         17.59     282.13 r
+  g_core[0].u_core/u_mxu/U28107/Y (NAND2x1_ASAP7_75t_R)
+                                                         16.72     298.85 f
+  g_core[0].u_core/u_mxu/U28108/Y (NOR2x1_ASAP7_75t_R)
+                                                         32.73     331.58 r
+  g_core[0].u_core/u_mxu/U28198/Y (AND2x2_ASAP7_75t_R)
+                                                         32.04     363.61 r
+  g_core[0].u_core/u_mxu/U28199/Y (INVx1_ASAP7_75t_R)    14.01     377.62 f
+  g_core[0].u_core/u_mxu/U28200/Y (OR2x2_ASAP7_75t_R)    27.23     404.85 f
+  g_core[0].u_core/u_mxu/U28201/Y (INVx1_ASAP7_75t_R)    13.77     418.62 r
+  g_core[0].u_core/u_mxu/U62391/Y (AO21x1_ASAP7_75t_R)
+                                                         20.19     438.81 r
+  g_core[0].u_core/u_mxu/U62402/Y (AOI211x1_ASAP7_75t_R)
+                                                         53.97     492.78 f
+  g_core[0].u_core/u_mxu/U62428/Y (INVx2_ASAP7_75t_R)    32.26     525.05 r
+  g_core[0].u_core/u_mxu/U12845/Y (NOR2x1_ASAP7_75t_R)
+                                                         54.66     579.70 f
+  g_core[0].u_core/u_mxu/U62447/Y (INVx1_ASAP7_75t_R)    56.11     635.81 r
+  g_core[0].u_core/u_mxu/U62600/Y (OAI22x1_ASAP7_75t_R)
+                                                         23.43     659.25 f
+  g_core[0].u_core/u_mxu/U62602/Y (NOR2x1_ASAP7_75t_R)
+                                                         18.71     677.95 r
+  g_core[0].u_core/u_mxu/U62670/Y (AND2x2_ASAP7_75t_R)
+                                                         21.37     699.32 r
+  g_core[0].u_core/u_mxu/U62671/Y (AO21x1_ASAP7_75t_R)
+                                                         21.57     720.89 r
+  g_core[0].u_core/u_mxu/U62672/Y (NOR2x1_ASAP7_75t_R)
+                                                         14.85     735.74 f
+  g_core[0].u_core/u_mxu/U62675/Y (NOR3x1_ASAP7_75t_R)
+                                                         19.85     755.59 r
+  g_core[0].u_core/u_mxu/U15191/Y (NOR2x1_ASAP7_75t_R)
+                                                         22.10     777.69 f
+  g_core[0].u_core/u_mxu/U62695/Y (NAND2x1_ASAP7_75t_R)
+                                                         25.49     803.17 r
+  g_core[0].u_core/u_mxu/U62696/Y (NOR2x1_ASAP7_75t_R)
+                                                         15.29     818.46 f
+  g_core[0].u_core/u_mxu/U62697/Y (NAND2x1_ASAP7_75t_R)
+                                                         15.68     834.14 r
+  g_core[0].u_core/u_mxu/U62792/Y (NOR2x1_ASAP7_75t_R)
+                                                         15.26     849.40 f
+  g_core[0].u_core/u_mxu/U62793/Y (NAND2x1_ASAP7_75t_R)
+                                                         11.35     860.75 r
+  g_core[0].u_core/u_mxu/U58/Y (INVx1_ASAP7_75t_R)       20.49     881.24 f
+  g_core[0].u_core/u_mxu/U62819/Y (NAND2x1_ASAP7_75t_R)
+                                                         25.98     907.22 r
+  g_core[0].u_core/u_mxu/U62820/Y (OR2x2_ASAP7_75t_R)    27.23     934.45 r
+  g_core[0].u_core/u_mxu/U62821/Y (INVx1_ASAP7_75t_R)    13.13     947.58 f
+  g_core[0].u_core/u_mxu/U62830/Y (XOR2x2_ASAP7_75t_R)
+                                                         38.29     985.87 r
+  g_core[0].u_core/u_mxu/U62831/Y (INVx1_ASAP7_75t_R)    11.69     997.57 f
+  g_core[0].u_core/u_mxu/U62835/Y (NOR3x1_ASAP7_75t_R)
+                                                         12.66    1010.23 r
+  g_core[0].u_core/u_mxu/U62836/Y (AND2x2_ASAP7_75t_R)
+                                                         21.58    1031.80 r
+  g_core[0].u_core/u_mxu/U62852/Y (AOI21x1_ASAP7_75t_R)
+                                                         10.79    1042.60 f
+  g_core[0].u_core/u_mxu/U766/Y (AND2x2_ASAP7_75t_R)     43.50    1086.09 f
+  g_core[0].u_core/u_mxu/U1913/Y (INVx1_ASAP7_75t_R)     26.34    1112.43 r
+  g_core[0].u_core/u_mxu/U23852/Y (OAI22x1_ASAP7_75t_R)
+                                                         26.50    1138.93 f
+  g_core[0].u_core/u_mxu/U131296/Y (NAND2x1_ASAP7_75t_R)
+                                                         19.70    1158.62 r
+  g_core[0].u_core/u_mxu/areg_reg[0][6][464]/D (DFFHQNx1_ASAP7_75t_R)
+                                                          0.00    1158.62 r
+  data arrival time                                               1158.62
+
+  clock clk (rise edge)                                1200.00    1200.00
+  clock network delay (ideal)                             0.00    1200.00
+  clock uncertainty                                     -24.00    1176.00
+  g_core[0].u_core/u_mxu/areg_reg[0][6][464]/CLK (DFFHQNx1_ASAP7_75t_R)
+                                                          0.00    1176.00 r
+  library setup time                                    -17.37    1158.63
+  data required time                                              1158.63
+  --------------------------------------------------------------------------
+  data required time                                              1158.63
+  data arrival time                                              -1158.62
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.01
+
+
+  Startpoint: g_core[0].u_core/u_mxu/mid2_reg[2][8][xb][9]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: g_core[0].u_core/u_mxu/areg_reg[0][6][272]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  g_core[0].u_core/u_mxu/mid2_reg[2][8][xb][9]/CLK (DFFHQNx1_ASAP7_75t_R)
+                                                          0.00 #     0.00 r
+  g_core[0].u_core/u_mxu/mid2_reg[2][8][xb][9]/QN (DFFHQNx1_ASAP7_75t_R)
+                                                         55.45      55.45 f
+  g_core[0].u_core/u_mxu/U29329/Y (INVx1_ASAP7_75t_R)    21.49      76.94 r
+  g_core[0].u_core/u_mxu/U29330/Y (NOR2x1_ASAP7_75t_R)
+                                                         18.13      95.07 f
+  g_core[0].u_core/u_mxu/U29337/Y (OAI21x1_ASAP7_75t_R)
+                                                         23.70     118.77 r
+  g_core[0].u_core/u_mxu/U29341/Y (AOI21x1_ASAP7_75t_R)
+                                                         23.16     141.93 f
+  g_core[0].u_core/u_mxu/U29349/Y (OAI21x1_ASAP7_75t_R)
+                                                         18.80     160.73 r
+  g_core[0].u_core/u_mxu/U29350/Y (AOI21x1_ASAP7_75t_R)
+                                                         10.78     171.50 f
+  g_core[0].u_core/u_mxu/U29351/Y (BUFx3_ASAP7_75t_R)    31.39     202.90 f
+  g_core[0].u_core/u_mxu/U29472/Y (OAI21x1_ASAP7_75t_R)
+                                                         16.68     219.58 r
+  g_core[0].u_core/u_mxu/U497/Y (XNOR2x2_ASAP7_75t_R)    44.96     264.54 f
+  g_core[0].u_core/u_mxu/U29484/Y (NOR2x1_ASAP7_75t_R)
+                                                         17.59     282.13 r
+  g_core[0].u_core/u_mxu/U29505/Y (NAND2x1_ASAP7_75t_R)
+                                                         16.72     298.85 f
+  g_core[0].u_core/u_mxu/U29506/Y (NOR2x1_ASAP7_75t_R)
+                                                         32.73     331.58 r
+  g_core[0].u_core/u_mxu/U29598/Y (AND2x2_ASAP7_75t_R)
+                                                         32.04     363.61 r
+  g_core[0].u_core/u_mxu/U29599/Y (INVx1_ASAP7_75t_R)    14.01     377.62 f
+  g_core[0].u_core/u_mxu/U29600/Y (OR2x2_ASAP7_75t_R)    27.23     404.85 f
+  g_core[0].u_core/u_mxu/U29601/Y (INVx1_ASAP7_75t_R)    13.77     418.62 r
+  g_core[0].u_core/u_mxu/U56516/Y (AO21x1_ASAP7_75t_R)
+                                                         20.19     438.81 r
+  g_core[0].u_core/u_mxu/U56525/Y (AOI211x1_ASAP7_75t_R)
+                                                         53.97     492.78 f
+  g_core[0].u_core/u_mxu/U56549/Y (INVx2_ASAP7_75t_R)    32.26     525.05 r
+  g_core[0].u_core/u_mxu/U56553/Y (NOR2x1_ASAP7_75t_R)
+                                                         54.66     579.70 f
+  g_core[0].u_core/u_mxu/U56568/Y (INVx1_ASAP7_75t_R)    56.11     635.81 r
+  g_core[0].u_core/u_mxu/U56725/Y (OAI22x1_ASAP7_75t_R)
+                                                         23.43     659.25 f
+  g_core[0].u_core/u_mxu/U56727/Y (NOR2x1_ASAP7_75t_R)
+                                                         18.71     677.95 r
+  g_core[0].u_core/u_mxu/U56794/Y (AND2x2_ASAP7_75t_R)
+                                                         21.37     699.32 r
+  g_core[0].u_core/u_mxu/U56795/Y (AO21x1_ASAP7_75t_R)
+                                                         21.57     720.89 r
+  g_core[0].u_core/u_mxu/U56796/Y (NOR2x1_ASAP7_75t_R)
+                                                         14.85     735.74 f
+  g_core[0].u_core/u_mxu/U56799/Y (NOR3x1_ASAP7_75t_R)
+                                                         19.85     755.59 r
+  g_core[0].u_core/u_mxu/U56806/Y (NOR2x1_ASAP7_75t_R)
+                                                         22.10     777.69 f
+  g_core[0].u_core/u_mxu/U56820/Y (NAND2x1_ASAP7_75t_R)
+                                                         25.49     803.17 r
+  g_core[0].u_core/u_mxu/U56821/Y (NOR2x1_ASAP7_75t_R)
+                                                         15.29     818.46 f
+  g_core[0].u_core/u_mxu/U56822/Y (NAND2x1_ASAP7_75t_R)
+                                                         15.68     834.14 r
+  g_core[0].u_core/u_mxu/U56915/Y (NOR2x1_ASAP7_75t_R)
+                                                         15.26     849.40 f
+  g_core[0].u_core/u_mxu/U56916/Y (NAND2x1_ASAP7_75t_R)
+                                                         11.35     860.75 r
+  g_core[0].u_core/u_mxu/U56/Y (INVx1_ASAP7_75t_R)       20.49     881.24 f
+  g_core[0].u_core/u_mxu/U56945/Y (NAND2x1_ASAP7_75t_R)
+                                                         25.98     907.22 r
+  g_core[0].u_core/u_mxu/U56946/Y (OR2x2_ASAP7_75t_R)    27.23     934.45 r
+  g_core[0].u_core/u_mxu/U56947/Y (INVx1_ASAP7_75t_R)    13.13     947.58 f
+  g_core[0].u_core/u_mxu/U56956/Y (XOR2x2_ASAP7_75t_R)
+                                                         38.29     985.87 r
+  g_core[0].u_core/u_mxu/U56957/Y (INVx1_ASAP7_75t_R)    11.69     997.57 f
+  g_core[0].u_core/u_mxu/U56961/Y (NOR3x1_ASAP7_75t_R)
+                                                         12.66    1010.23 r
+  g_core[0].u_core/u_mxu/U56962/Y (AND2x2_ASAP7_75t_R)
+                                                         21.58    1031.80 r
+  g_core[0].u_core/u_mxu/U56978/Y (AOI21x1_ASAP7_75t_R)
+                                                         10.79    1042.60 f
+  g_core[0].u_core/u_mxu/U56984/Y (AND2x2_ASAP7_75t_R)
+                                                         43.50    1086.09 f
+  g_core[0].u_core/u_mxu/U1150/Y (INVx1_ASAP7_75t_R)     26.34    1112.43 r
+  g_core[0].u_core/u_mxu/U24675/Y (OAI22x1_ASAP7_75t_R)
+                                                         26.50    1138.93 f
+  g_core[0].u_core/u_mxu/U128503/Y (NAND2x1_ASAP7_75t_R)
+                                                         19.70    1158.62 r
+  g_core[0].u_core/u_mxu/areg_reg[0][6][272]/D (DFFHQNx1_ASAP7_75t_R)
+                                                          0.00    1158.62 r
+  data arrival time                                               1158.62
+
+  clock clk (rise edge)                                1200.00    1200.00
+  clock network delay (ideal)                             0.00    1200.00
+  clock uncertainty                                     -24.00    1176.00
+  g_core[0].u_core/u_mxu/areg_reg[0][6][272]/CLK (DFFHQNx1_ASAP7_75t_R)
+                                                          0.00    1176.00 r
+  library setup time                                    -17.37    1158.63
+  data required time                                              1158.63
+  --------------------------------------------------------------------------
+  data required time                                              1158.63
+  data arrival time                                              -1158.62
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.01
+
+
+  Startpoint: g_core[0].u_core/u_mxu/mid2_reg[2][8][xb][9]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: g_core[0].u_core/u_mxu/areg_reg[0][6][273]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  g_core[0].u_core/u_mxu/mid2_reg[2][8][xb][9]/CLK (DFFHQNx1_ASAP7_75t_R)
+                                                          0.00 #     0.00 r
+  g_core[0].u_core/u_mxu/mid2_reg[2][8][xb][9]/QN (DFFHQNx1_ASAP7_75t_R)
+                                                         55.45      55.45 f
+  g_core[0].u_core/u_mxu/U29329/Y (INVx1_ASAP7_75t_R)    21.49      76.94 r
+  g_core[0].u_core/u_mxu/U29330/Y (NOR2x1_ASAP7_75t_R)
+                                                         18.13      95.07 f
+  g_core[0].u_core/u_mxu/U29337/Y (OAI21x1_ASAP7_75t_R)
+                                                         23.70     118.77 r
+  g_core[0].u_core/u_mxu/U29341/Y (AOI21x1_ASAP7_75t_R)
+                                                         23.16     141.93 f
+  g_core[0].u_core/u_mxu/U29349/Y (OAI21x1_ASAP7_75t_R)
+                                                         18.80     160.73 r
+  g_core[0].u_core/u_mxu/U29350/Y (AOI21x1_ASAP7_75t_R)
+                                                         10.78     171.50 f
+  g_core[0].u_core/u_mxu/U29351/Y (BUFx3_ASAP7_75t_R)    31.39     202.90 f
+  g_core[0].u_core/u_mxu/U29472/Y (OAI21x1_ASAP7_75t_R)
+                                                         16.68     219.58 r
+  g_core[0].u_core/u_mxu/U497/Y (XNOR2x2_ASAP7_75t_R)    44.96     264.54 f
+  g_core[0].u_core/u_mxu/U29484/Y (NOR2x1_ASAP7_75t_R)
+                                                         17.59     282.13 r
+  g_core[0].u_core/u_mxu/U29505/Y (NAND2x1_ASAP7_75t_R)
+                                                         16.72     298.85 f
+  g_core[0].u_core/u_mxu/U29506/Y (NOR2x1_ASAP7_75t_R)
+                                                         32.73     331.58 r
+  g_core[0].u_core/u_mxu/U29598/Y (AND2x2_ASAP7_75t_R)
+                                                         32.04     363.61 r
+  g_core[0].u_core/u_mxu/U29599/Y (INVx1_ASAP7_75t_R)    14.01     377.62 f
+  g_core[0].u_core/u_mxu/U29600/Y (OR2x2_ASAP7_75t_R)    27.23     404.85 f
+  g_core[0].u_core/u_mxu/U29601/Y (INVx1_ASAP7_75t_R)    13.77     418.62 r
+  g_core[0].u_core/u_mxu/U56516/Y (AO21x1_ASAP7_75t_R)
+                                                         20.19     438.81 r
+  g_core[0].u_core/u_mxu/U56525/Y (AOI211x1_ASAP7_75t_R)
+                                                         53.97     492.78 f
+  g_core[0].u_core/u_mxu/U56549/Y (INVx2_ASAP7_75t_R)    32.26     525.05 r
+  g_core[0].u_core/u_mxu/U56553/Y (NOR2x1_ASAP7_75t_R)
+                                                         54.66     579.70 f
+  g_core[0].u_core/u_mxu/U56568/Y (INVx1_ASAP7_75t_R)    56.11     635.81 r
+  g_core[0].u_core/u_mxu/U56725/Y (OAI22x1_ASAP7_75t_R)
+                                                         23.43     659.25 f
+  g_core[0].u_core/u_mxu/U56727/Y (NOR2x1_ASAP7_75t_R)
+                                                         18.71     677.95 r
+  g_core[0].u_core/u_mxu/U56794/Y (AND2x2_ASAP7_75t_R)
+                                                         21.37     699.32 r
+  g_core[0].u_core/u_mxu/U56795/Y (AO21x1_ASAP7_75t_R)
+                                                         21.57     720.89 r
+  g_core[0].u_core/u_mxu/U56796/Y (NOR2x1_ASAP7_75t_R)
+                                                         14.85     735.74 f
+  g_core[0].u_core/u_mxu/U56799/Y (NOR3x1_ASAP7_75t_R)
+                                                         19.85     755.59 r
+  g_core[0].u_core/u_mxu/U56806/Y (NOR2x1_ASAP7_75t_R)
+                                                         22.10     777.69 f
+  g_core[0].u_core/u_mxu/U56820/Y (NAND2x1_ASAP7_75t_R)
+                                                         25.49     803.17 r
+  g_core[0].u_core/u_mxu/U56821/Y (NOR2x1_ASAP7_75t_R)
+                                                         15.29     818.46 f
+  g_core[0].u_core/u_mxu/U56822/Y (NAND2x1_ASAP7_75t_R)
+                                                         15.68     834.14 r
+  g_core[0].u_core/u_mxu/U56915/Y (NOR2x1_ASAP7_75t_R)
+                                                         15.26     849.40 f
+  g_core[0].u_core/u_mxu/U56916/Y (NAND2x1_ASAP7_75t_R)
+                                                         11.35     860.75 r
+  g_core[0].u_core/u_mxu/U56/Y (INVx1_ASAP7_75t_R)       20.49     881.24 f
+  g_core[0].u_core/u_mxu/U56945/Y (NAND2x1_ASAP7_75t_R)
+                                                         25.98     907.22 r
+  g_core[0].u_core/u_mxu/U56946/Y (OR2x2_ASAP7_75t_R)    27.23     934.45 r
+  g_core[0].u_core/u_mxu/U56947/Y (INVx1_ASAP7_75t_R)    13.13     947.58 f
+  g_core[0].u_core/u_mxu/U56956/Y (XOR2x2_ASAP7_75t_R)
+                                                         38.29     985.87 r
+  g_core[0].u_core/u_mxu/U56957/Y (INVx1_ASAP7_75t_R)    11.69     997.57 f
+  g_core[0].u_core/u_mxu/U56961/Y (NOR3x1_ASAP7_75t_R)
+                                                         12.66    1010.23 r
+  g_core[0].u_core/u_mxu/U56962/Y (AND2x2_ASAP7_75t_R)
+                                                         21.58    1031.80 r
+  g_core[0].u_core/u_mxu/U56978/Y (AOI21x1_ASAP7_75t_R)
+                                                         10.79    1042.60 f
+  g_core[0].u_core/u_mxu/U56984/Y (AND2x2_ASAP7_75t_R)
+                                                         43.50    1086.09 f
+  g_core[0].u_core/u_mxu/U1932/Y (INVx1_ASAP7_75t_R)     26.34    1112.43 r
+  g_core[0].u_core/u_mxu/U24677/Y (OAI22x1_ASAP7_75t_R)
+                                                         26.50    1138.93 f
+  g_core[0].u_core/u_mxu/U128497/Y (NAND2x1_ASAP7_75t_R)
+                                                         19.70    1158.62 r
+  g_core[0].u_core/u_mxu/areg_reg[0][6][273]/D (DFFHQNx1_ASAP7_75t_R)
+                                                          0.00    1158.62 r
+  data arrival time                                               1158.62
+
+  clock clk (rise edge)                                1200.00    1200.00
+  clock network delay (ideal)                             0.00    1200.00
+  clock uncertainty                                     -24.00    1176.00
+  g_core[0].u_core/u_mxu/areg_reg[0][6][273]/CLK (DFFHQNx1_ASAP7_75t_R)
+                                                          0.00    1176.00 r
+  library setup time                                    -17.37    1158.63
+  data required time                                              1158.63
+  --------------------------------------------------------------------------
+  data required time                                              1158.63
+  data arrival time                                              -1158.62
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.01
+
+
+  Startpoint: g_core[0].u_core/R_10589
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: g_core[0].u_core/xreg_reg[6][30]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  g_core[0].u_core/R_10589/CLK (DFFHQNx2_ASAP7_75t_R)     0.00       0.00 r
+  g_core[0].u_core/R_10589/QN (DFFHQNx2_ASAP7_75t_R)     73.04      73.04 r
+  g_core[0].u_core/U2740/Y (INVx1_ASAP7_75t_R)           35.48     108.52 f
+  g_core[0].u_core/U2741/Y (NAND2x2_ASAP7_75t_R)         27.30     135.82 r
+  g_core[0].u_core/U2742/Y (NOR2x1_ASAP7_75t_R)          28.37     164.19 f
+  g_core[0].u_core/U2743/Y (NAND2x1_ASAP7_75t_R)         18.86     183.05 r
+  g_core[0].u_core/U225/Y (BUFx4f_ASAP7_75t_R)           54.23     237.28 r
+  g_core[0].u_core/U2884/Y (OAI22x1_ASAP7_75t_R)         22.37     259.65 f
+  g_core[0].u_core/U2888/Y (OR4x1_ASAP7_75t_R)           41.50     301.15 f
+  g_core[0].u_core/U2901/Y (NOR2x1_ASAP7_75t_R)          13.69     314.84 r
+  g_core[0].u_core/U2902/Y (NAND2x1_ASAP7_75t_R)         34.96     349.80 f
+  g_core[0].u_core/U2904/Y (OA21x2_ASAP7_75t_R)          69.80     419.61 f
+  g_core[0].u_core/U5045/Y (AND2x2_ASAP7_75t_R)          35.94     455.54 f
+  g_core[0].u_core/U5046/Y (XOR2x2_ASAP7_75t_R)          35.99     491.53 r
+  g_core[0].u_core/U5047/Y (NOR2x1_ASAP7_75t_R)          17.62     509.15 f
+  g_core[0].u_core/U5051/Y (NOR2x1_ASAP7_75t_R)          16.18     525.33 r
+  g_core[0].u_core/U5066/Y (AOI21x1_ASAP7_75t_R)         14.88     540.21 f
+  g_core[0].u_core/U5071/Y (OAI21x1_ASAP7_75t_R)         16.75     556.96 r
+  g_core[0].u_core/U5074/Y (AOI21x1_ASAP7_75t_R)         13.80     570.76 f
+  g_core[0].u_core/U5076/Y (OAI21x1_ASAP7_75t_R)         16.51     587.26 r
+  g_core[0].u_core/U5079/Y (AOI21x1_ASAP7_75t_R)         13.98     601.25 f
+  g_core[0].u_core/U5081/Y (OAI21x1_ASAP7_75t_R)         16.56     617.80 r
+  g_core[0].u_core/U5083/Y (AOI21x1_ASAP7_75t_R)         13.98     631.79 f
+  g_core[0].u_core/U5085/Y (OAI21x1_ASAP7_75t_R)         16.56     648.34 r
+  g_core[0].u_core/U5088/Y (AOI21x1_ASAP7_75t_R)         13.98     662.32 f
+  g_core[0].u_core/U5090/Y (OAI21x1_ASAP7_75t_R)         16.56     678.88 r
+  g_core[0].u_core/U5092/Y (AOI21x1_ASAP7_75t_R)         13.98     692.86 f
+  g_core[0].u_core/U5094/Y (OAI21x1_ASAP7_75t_R)         16.56     709.42 r
+  g_core[0].u_core/U5096/Y (AOI21x1_ASAP7_75t_R)         13.98     723.40 f
+  g_core[0].u_core/U5098/Y (OAI21x1_ASAP7_75t_R)         16.56     739.96 r
+  g_core[0].u_core/U5101/Y (AOI21x1_ASAP7_75t_R)         13.98     753.94 f
+  g_core[0].u_core/U5102/Y (OAI21x1_ASAP7_75t_R)         16.56     770.50 r
+  g_core[0].u_core/U5105/Y (AOI21x1_ASAP7_75t_R)         13.98     784.48 f
+  g_core[0].u_core/U5107/Y (OAI21x1_ASAP7_75t_R)         16.54     801.02 r
+  g_core[0].u_core/DP_OP_596_1548_4614/U50/CON (FAx1_ASAP7_75t_R)
+                                                         24.41     825.43 f
+  g_core[0].u_core/DP_OP_596_1548_4614/U46/CON (FAx1_ASAP7_75t_R)
+                                                         37.16     862.59 r
+  g_core[0].u_core/U4572/Y (AOI21x1_ASAP7_75t_R)         20.73     883.33 f
+  g_core[0].u_core/U4574/Y (OAI21x1_ASAP7_75t_R)         20.05     903.37 r
+  g_core[0].u_core/U4577/Y (AOI21x1_ASAP7_75t_R)         15.94     919.31 f
+  g_core[0].u_core/U4579/Y (OAI21x1_ASAP7_75t_R)         17.36     936.68 r
+  g_core[0].u_core/U4582/Y (AOI21x1_ASAP7_75t_R)         13.87     950.55 f
+  g_core[0].u_core/DP_OP_596_1548_4614/U13/CON (FAx1_ASAP7_75t_R)
+                                                         31.61     982.16 r
+  g_core[0].u_core/U15137/Y (XNOR2x2_ASAP7_75t_R)        42.39    1024.54 f
+  g_core[0].u_core/U15155/Y (AO21x1_ASAP7_75t_R)         21.19    1045.73 f
+  g_core[0].u_core/U15157/Y (AOI21x1_ASAP7_75t_R)        25.13    1070.87 r
+  g_core[0].u_core/U15158/Y (INVx3_ASAP7_75t_R)          23.19    1094.05 f
+  g_core[0].u_core/U15159/Y (INVx2_ASAP7_75t_R)          37.21    1131.27 r
+  g_core[0].u_core/U15797/Y (AO21x1_ASAP7_75t_R)         24.59    1155.85 r
+  g_core[0].u_core/xreg_reg[6][30]/D (DFFHQNx1_ASAP7_75t_R)
+                                                          0.00    1155.85 r
+  data arrival time                                               1155.85
+
+  clock clk (rise edge)                                1200.00    1200.00
+  clock network delay (ideal)                             0.00    1200.00
+  clock uncertainty                                     -24.00    1176.00
+  g_core[0].u_core/xreg_reg[6][30]/CLK (DFFHQNx1_ASAP7_75t_R)
+                                                          0.00    1176.00 r
+  library setup time                                    -20.13    1155.87
+  data required time                                              1155.87
+  --------------------------------------------------------------------------
+  data required time                                              1155.87
+  data arrival time                                              -1155.85
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.02
+
+
+  Startpoint: g_core[0].u_core/u_mxu/mid2_reg[2][14][xb][9]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: g_core[0].u_core/u_mxu/areg_reg[0][14][464]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  g_core[0].u_core/u_mxu/mid2_reg[2][14][xb][9]/CLK (DFFHQNx1_ASAP7_75t_R)
+                                                          0.00 #     0.00 r
+  g_core[0].u_core/u_mxu/mid2_reg[2][14][xb][9]/QN (DFFHQNx1_ASAP7_75t_R)
+                                                         55.45      55.45 f
+  g_core[0].u_core/u_mxu/U27926/Y (INVx1_ASAP7_75t_R)    21.49      76.94 r
+  g_core[0].u_core/u_mxu/U27927/Y (NOR2x1_ASAP7_75t_R)
+                                                         18.13      95.07 f
+  g_core[0].u_core/u_mxu/U27935/Y (OAI21x1_ASAP7_75t_R)
+                                                         23.70     118.77 r
+  g_core[0].u_core/u_mxu/U27939/Y (AOI21x1_ASAP7_75t_R)
+                                                         23.16     141.93 f
+  g_core[0].u_core/u_mxu/U27947/Y (OAI21x1_ASAP7_75t_R)
+                                                         18.80     160.73 r
+  g_core[0].u_core/u_mxu/U27948/Y (AOI21x1_ASAP7_75t_R)
+                                                         10.78     171.50 f
+  g_core[0].u_core/u_mxu/U27949/Y (BUFx3_ASAP7_75t_R)    31.39     202.90 f
+  g_core[0].u_core/u_mxu/U28074/Y (OAI21x1_ASAP7_75t_R)
+                                                         16.68     219.58 r
+  g_core[0].u_core/u_mxu/U511/Y (XNOR2x2_ASAP7_75t_R)    44.96     264.54 f
+  g_core[0].u_core/u_mxu/U28087/Y (NOR2x1_ASAP7_75t_R)
+                                                         17.59     282.13 r
+  g_core[0].u_core/u_mxu/U28107/Y (NAND2x1_ASAP7_75t_R)
+                                                         16.72     298.85 f
+  g_core[0].u_core/u_mxu/U28108/Y (NOR2x1_ASAP7_75t_R)
+                                                         32.73     331.58 r
+  g_core[0].u_core/u_mxu/U28198/Y (AND2x2_ASAP7_75t_R)
+                                                         32.04     363.61 r
+  g_core[0].u_core/u_mxu/U28199/Y (INVx1_ASAP7_75t_R)    14.01     377.62 f
+  g_core[0].u_core/u_mxu/U28200/Y (OR2x2_ASAP7_75t_R)    27.23     404.85 f
+  g_core[0].u_core/u_mxu/U28201/Y (INVx1_ASAP7_75t_R)    13.77     418.62 r
+  g_core[0].u_core/u_mxu/U62391/Y (AO21x1_ASAP7_75t_R)
+                                                         20.19     438.81 r
+  g_core[0].u_core/u_mxu/U62402/Y (AOI211x1_ASAP7_75t_R)
+                                                         53.97     492.78 f
+  g_core[0].u_core/u_mxu/U62428/Y (INVx2_ASAP7_75t_R)    32.26     525.05 r
+  g_core[0].u_core/u_mxu/U12845/Y (NOR2x1_ASAP7_75t_R)
+                                                         54.66     579.70 f
+  g_core[0].u_core/u_mxu/U62447/Y (INVx1_ASAP7_75t_R)    56.11     635.81 r
+  g_core[0].u_core/u_mxu/U62600/Y (OAI22x1_ASAP7_75t_R)
+                                                         23.43     659.25 f
+  g_core[0].u_core/u_mxu/U62602/Y (NOR2x1_ASAP7_75t_R)
+                                                         18.71     677.95 r
+  g_core[0].u_core/u_mxu/U62670/Y (AND2x2_ASAP7_75t_R)
+                                                         21.37     699.32 r
+  g_core[0].u_core/u_mxu/U62671/Y (AO21x1_ASAP7_75t_R)
+                                                         21.57     720.89 r
+  g_core[0].u_core/u_mxu/U62672/Y (NOR2x1_ASAP7_75t_R)
+                                                         14.85     735.74 f
+  g_core[0].u_core/u_mxu/U62675/Y (NOR3x1_ASAP7_75t_R)
+                                                         19.85     755.59 r
+  g_core[0].u_core/u_mxu/U15191/Y (NOR2x1_ASAP7_75t_R)
+                                                         22.10     777.69 f
+  g_core[0].u_core/u_mxu/U62695/Y (NAND2x1_ASAP7_75t_R)
+                                                         25.49     803.17 r
+  g_core[0].u_core/u_mxu/U62696/Y (NOR2x1_ASAP7_75t_R)
+                                                         15.29     818.46 f
+  g_core[0].u_core/u_mxu/U62697/Y (NAND2x1_ASAP7_75t_R)
+                                                         15.68     834.14 r
+  g_core[0].u_core/u_mxu/U62792/Y (NOR2x1_ASAP7_75t_R)
+                                                         15.26     849.40 f
+  g_core[0].u_core/u_mxu/U62793/Y (NAND2x1_ASAP7_75t_R)
+                                                         11.35     860.75 r
+  g_core[0].u_core/u_mxu/U58/Y (INVx1_ASAP7_75t_R)       20.49     881.24 f
+  g_core[0].u_core/u_mxu/U62819/Y (NAND2x1_ASAP7_75t_R)
+                                                         25.98     907.22 r
+  g_core[0].u_core/u_mxu/U62820/Y (OR2x2_ASAP7_75t_R)    27.23     934.45 r
+  g_core[0].u_core/u_mxu/U62821/Y (INVx1_ASAP7_75t_R)    13.13     947.58 f
+  g_core[0].u_core/u_mxu/U62830/Y (XOR2x2_ASAP7_75t_R)
+                                                         38.29     985.87 r
+  g_core[0].u_core/u_mxu/U62831/Y (INVx1_ASAP7_75t_R)    11.69     997.57 f
+  g_core[0].u_core/u_mxu/U62835/Y (NOR3x1_ASAP7_75t_R)
+                                                         12.66    1010.23 r
+  g_core[0].u_core/u_mxu/U62836/Y (AND2x2_ASAP7_75t_R)
+                                                         21.58    1031.80 r
+  g_core[0].u_core/u_mxu/U62852/Y (AOI21x1_ASAP7_75t_R)
+                                                         10.79    1042.60 f
+  g_core[0].u_core/u_mxu/U766/Y (AND2x2_ASAP7_75t_R)     43.50    1086.09 f
+  g_core[0].u_core/u_mxu/U1913/Y (INVx1_ASAP7_75t_R)     26.34    1112.43 r
+  g_core[0].u_core/u_mxu/U23852/Y (OAI22x1_ASAP7_75t_R)
+                                                         26.50    1138.93 f
+  g_core[0].u_core/u_mxu/U131294/Y (NAND2x1_ASAP7_75t_R)
+                                                         19.70    1158.62 r
+  g_core[0].u_core/u_mxu/areg_reg[0][14][464]/D (DFFHQNx1_ASAP7_75t_R)
+                                                          0.00    1158.62 r
+  data arrival time                                               1158.62
+
+  clock clk (rise edge)                                1200.00    1200.00
+  clock network delay (ideal)                             0.00    1200.00
+  clock uncertainty                                     -24.00    1176.00
+  g_core[0].u_core/u_mxu/areg_reg[0][14][464]/CLK (DFFHQNx1_ASAP7_75t_R)
+                                                          0.00    1176.00 r
+  library setup time                                    -17.36    1158.64
+  data required time                                              1158.64
+  --------------------------------------------------------------------------
+  data required time                                              1158.64
+  data arrival time                                              -1158.62
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.02
+
+
+  Startpoint: g_core[2].u_core/u_mxu/b0_reg[44]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: g_core[2].u_core/u_mxu/prod1_reg[3][2][22]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  g_core[2].u_core/u_mxu/b0_reg[44]/CLK (DFFHQNx1_ASAP7_75t_R)
+                                                          0.00       0.00 r
+  g_core[2].u_core/u_mxu/b0_reg[44]/QN (DFFHQNx1_ASAP7_75t_R)
+                                                         50.63      50.63 f
+  g_core[2].u_core/u_mxu/U67491/Y (OR4x1_ASAP7_75t_R)    39.81      90.44 f
+  g_core[2].u_core/u_mxu/U67492/Y (OR3x1_ASAP7_75t_R)    28.99     119.43 f
+  g_core[2].u_core/u_mxu/U858/Y (OR3x2_ASAP7_75t_R)      59.60     179.03 f
+  g_core[2].u_core/u_mxu/U2494/Y (AND2x2_ASAP7_75t_R)    47.71     226.73 f
+  g_core[2].u_core/u_mxu/U144390/Y (INVx1_ASAP7_75t_R)
+                                                         64.87     291.61 r
+  g_core[2].u_core/u_mxu/U4916/Y (NOR2x1_ASAP7_75t_R)    33.96     325.57 f
+  g_core[2].u_core/u_mxu/mult_x_30213/U67/CON (FAx1_ASAP7_75t_R)
+                                                         38.59     364.16 r
+  g_core[2].u_core/u_mxu/mult_x_30213/U67/SN (FAx1_ASAP7_75t_R)
+                                                         29.06     393.22 f
+  g_core[2].u_core/u_mxu/mult_x_30213/U65/CON (FAx1_ASAP7_75t_R)
+                                                         37.14     430.36 r
+  g_core[2].u_core/u_mxu/mult_x_30213/U58/SN (FAx1_ASAP7_75t_R)
+                                                         71.47     501.83 f
+  g_core[2].u_core/u_mxu/mult_x_30213/U57/CON (FAx1_ASAP7_75t_R)
+                                                         41.81     543.64 r
+  g_core[2].u_core/u_mxu/mult_x_30213/U57/SN (FAx1_ASAP7_75t_R)
+                                                         29.27     572.91 f
+  g_core[2].u_core/u_mxu/mult_x_30213/U20/CON (FAx1_ASAP7_75t_R)
+                                                         30.48     603.39 r
+  g_core[2].u_core/u_mxu/U181272/Y (INVx1_ASAP7_75t_R)
+                                                         18.31     621.70 f
+  g_core[2].u_core/u_mxu/mult_x_30213/U17/CON (FAx1_ASAP7_75t_R)
+                                                         22.29     643.99 r
+  g_core[2].u_core/u_mxu/U181268/Y (INVx1_ASAP7_75t_R)
+                                                         18.07     662.06 f
+  g_core[2].u_core/u_mxu/mult_x_30213/U14/CON (FAx1_ASAP7_75t_R)
+                                                         22.19     684.25 r
+  g_core[2].u_core/u_mxu/U181267/Y (INVx1_ASAP7_75t_R)
+                                                         18.13     702.39 f
+  g_core[2].u_core/u_mxu/mult_x_30213/U11/CON (FAx1_ASAP7_75t_R)
+                                                         31.71     734.10 r
+  g_core[2].u_core/u_mxu/U67490/Y (OAI21x1_ASAP7_75t_R)
+                                                         19.10     753.20 f
+  g_core[2].u_core/u_mxu/mult_x_30213/U7/CON (FAx1_ASAP7_75t_R)
+                                                         29.97     783.17 r
+  g_core[2].u_core/u_mxu/mult_x_30213/U5/CON (FAx1_ASAP7_75t_R)
+                                                         25.83     809.00 f
+  g_core[2].u_core/u_mxu/U143816/Y (INVx1_ASAP7_75t_R)
+                                                         19.19     828.19 r
+  g_core[2].u_core/u_mxu/U143817/Y (NAND2x1_ASAP7_75t_R)
+                                                         26.16     854.35 f
+  g_core[2].u_core/u_mxu/U143821/Y (INVx1_ASAP7_75t_R)
+                                                         28.86     883.21 r
+  g_core[2].u_core/u_mxu/U143825/Y (AO221x1_ASAP7_75t_R)
+                                                         34.86     918.07 r
+  g_core[2].u_core/u_mxu/U143828/Y (AND4x1_ASAP7_75t_R)
+                                                         31.01     949.08 r
+  g_core[2].u_core/u_mxu/U143839/Y (AND4x1_ASAP7_75t_R)
+                                                         30.65     979.73 r
+  g_core[2].u_core/u_mxu/U143846/Y (AO31x2_ASAP7_75t_R)
+                                                         22.05    1001.79 r
+  g_core[2].u_core/u_mxu/U143847/Y (OR4x1_ASAP7_75t_R)
+                                                         20.36    1022.15 r
+  g_core[2].u_core/u_mxu/U143853/Y (OR2x2_ASAP7_75t_R)
+                                                         25.81    1047.96 r
+  g_core[2].u_core/u_mxu/U184310/Y (NOR2x1_ASAP7_75t_R)
+                                                         31.61    1079.57 f
+  g_core[2].u_core/u_mxu/U184320/Y (INVx1_ASAP7_75t_R)
+                                                         40.93    1120.50 r
+  g_core[2].u_core/u_mxu/U184432/Y (OA211x2_ASAP7_75t_R)
+                                                         35.24    1155.74 r
+  g_core[2].u_core/u_mxu/prod1_reg[3][2][22]/D (DFFHQNx1_ASAP7_75t_R)
+                                                          0.00    1155.74 r
+  data arrival time                                               1155.74
+
+  clock clk (rise edge)                                1200.00    1200.00
+  clock network delay (ideal)                             0.00    1200.00
+  clock uncertainty                                     -24.00    1176.00
+  g_core[2].u_core/u_mxu/prod1_reg[3][2][22]/CLK (DFFHQNx1_ASAP7_75t_R)
+                                                          0.00    1176.00 r
+  library setup time                                    -20.23    1155.77
+  data required time                                              1155.77
+  --------------------------------------------------------------------------
+  data required time                                              1155.77
+  data arrival time                                              -1155.74
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.03
+
+
+1

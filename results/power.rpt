@@ -1,0 +1,96 @@
+ 
+****************************************
+Report : power
+        -hier
+        -analysis_effort low
+Design : accel_top
+Version: W-2024.09
+Date   : Tue Nov 24 23:04:55 2026
+****************************************
+
+
+Library(s) Used:
+
+    asap7sc7p5t_SIMPLE_RVT_TT_nldm_211120 (File: /home/bbianco3/SIGarch/sigarch-ml-accelerator-template/pdk/asap7/db/TT_RVT/asap7sc7p5t_SIMPLE_RVT_TT_nldm_211120.db)
+    asap7sc7p5t_AO_RVT_TT_nldm_211120 (File: /home/bbianco3/SIGarch/sigarch-ml-accelerator-template/pdk/asap7/db/TT_RVT/asap7sc7p5t_AO_RVT_TT_nldm_211120.db)
+    asap7sc7p5t_INVBUF_RVT_TT_nldm_211120 (File: /home/bbianco3/SIGarch/sigarch-ml-accelerator-template/pdk/asap7/db/TT_RVT/asap7sc7p5t_INVBUF_RVT_TT_nldm_220122.db)
+    asap7sc7p5t_OA_RVT_TT_nldm_211120 (File: /home/bbianco3/SIGarch/sigarch-ml-accelerator-template/pdk/asap7/db/TT_RVT/asap7sc7p5t_OA_RVT_TT_nldm_211120.db)
+    asap7sc7p5t_SEQ_RVT_TT_nldm_220123 (File: /home/bbianco3/SIGarch/sigarch-ml-accelerator-template/pdk/asap7/db/TT_RVT/asap7sc7p5t_SEQ_RVT_TT_nldm_220123.db)
+    sram1rw_512x128_TT (File: /home/bbianco3/SIGarch/sigarch-ml-accelerator-template/pdk/asap7/sram/db/TT/sram1rw_512x128_TT.db)
+
+
+Operating Conditions: PVT_0P7V_25C   Library: asap7sc7p5t_AO_RVT_TT_nldm_211120
+Wire Load Model Mode: top
+
+
+Global Operating Voltage = 0.7  
+Power-specific unit information :
+    Voltage Units = 1V
+    Capacitance Units = 1.000000ff
+    Time Units = 1ps
+    Dynamic Power Units = 1mW    (derived from V,C,T units)
+    Leakage Power Units = 1pW
+
+
+--------------------------------------------------------------------------------
+                                       Switch   Int      Leak     Total
+Hierarchy                              Power    Power    Power    Power    %
+--------------------------------------------------------------------------------
+accel_top                                 1.691    8.339 1.77e+08   10.207 100.0
+  u_arb (accel_axi_arbiter_N4_HBM_ADDR_W32_HBM_DATA_W256_HBM_ID_W4)
+                                       2.76e-03 1.06e-02 1.93e+05 1.35e-02   0.1
+  g_core[3].u_axi (accel_axi_master_HBM_ADDR_W32_HBM_DATA_W256_HBM_ID_W4_ID_VALUE3)
+                                       6.26e-02    0.331 1.93e+05    0.394   3.9
+  g_core[3].u_spad (accel_spad_HBM_DATA_W256_SPAD_KB16_0)
+                                       1.63e-02 2.30e-02 2.73e+06 4.21e-02   0.4
+    g_sram.u_sram (accel_sram_1rw_DEPTH512_WIDTH256_0)
+                                       3.24e-03 1.67e-02 2.66e+06 2.26e-02   0.2
+  g_core[3].u_core (accel_core_CORE_ID3_VLEN128_HBM_DATA_W256_NUM_VPUS4_NUM_MXUS4_MAT_DIM16_NUM_TREGS2_NUM_ACCS1_MXU_ROWS4_SPAD_KB16_ICACHE_LINES16)
+                                          0.323    1.631 4.12e+07    1.996  19.6
+    u_mxu (accel_mxu_MAT_DIM16_NUM_TREGS2_NUM_ACCS1_MXU_ROWS4_0)
+                                       3.83e-02    0.295 2.79e+07    0.361   3.5
+    u_vpu (accel_vpu_VLEN128_0)        2.15e-02    0.179 8.60e+06    0.209   2.0
+    u_icache (accel_icache_LINES16_HBM_DATA_W256_0)
+                                       1.42e-02 4.87e-02 2.04e+06 6.49e-02   0.6
+  g_core[2].u_axi (accel_axi_master_HBM_ADDR_W32_HBM_DATA_W256_HBM_ID_W4_ID_VALUE2)
+                                       6.26e-02    0.331 1.93e+05    0.394   3.9
+  g_core[2].u_spad (accel_spad_HBM_DATA_W256_SPAD_KB16_1)
+                                       1.67e-02 2.30e-02 2.73e+06 4.24e-02   0.4
+    g_sram.u_sram (accel_sram_1rw_DEPTH512_WIDTH256_1)
+                                       3.24e-03 1.67e-02 2.66e+06 2.26e-02   0.2
+  g_core[2].u_core (accel_core_CORE_ID2_VLEN128_HBM_DATA_W256_NUM_VPUS4_NUM_MXUS4_MAT_DIM16_NUM_TREGS2_NUM_ACCS1_MXU_ROWS4_SPAD_KB16_ICACHE_LINES16)
+                                          0.326    1.634 4.05e+07    2.000  19.6
+    u_mxu (accel_mxu_MAT_DIM16_NUM_TREGS2_NUM_ACCS1_MXU_ROWS4_1)
+                                       3.81e-02    0.294 2.78e+07    0.360   3.5
+    u_vpu (accel_vpu_VLEN128_1)        2.32e-02    0.181 8.10e+06    0.213   2.1
+    u_icache (accel_icache_LINES16_HBM_DATA_W256_1)
+                                       1.42e-02 4.86e-02 2.04e+06 6.48e-02   0.6
+  g_core[1].u_axi (accel_axi_master_HBM_ADDR_W32_HBM_DATA_W256_HBM_ID_W4_ID_VALUE1)
+                                       6.25e-02    0.331 1.93e+05    0.394   3.9
+  g_core[1].u_spad (accel_spad_HBM_DATA_W256_SPAD_KB16_2)
+                                       1.66e-02 2.30e-02 2.73e+06 4.23e-02   0.4
+    g_sram.u_sram (accel_sram_1rw_DEPTH512_WIDTH256_2)
+                                       3.24e-03 1.67e-02 2.66e+06 2.26e-02   0.2
+  g_core[1].u_core (accel_core_CORE_ID1_VLEN128_HBM_DATA_W256_NUM_VPUS4_NUM_MXUS4_MAT_DIM16_NUM_TREGS2_NUM_ACCS1_MXU_ROWS4_SPAD_KB16_ICACHE_LINES16)
+                                          0.324    1.635 4.16e+07    2.000  19.6
+    u_mxu (accel_mxu_MAT_DIM16_NUM_TREGS2_NUM_ACCS1_MXU_ROWS4_2)
+                                       3.99e-02    0.296 2.81e+07    0.364   3.6
+    u_vpu (accel_vpu_VLEN128_2)        2.06e-02    0.178 8.83e+06    0.207   2.0
+    u_icache (accel_icache_LINES16_HBM_DATA_W256_2)
+                                       1.42e-02 4.86e-02 2.04e+06 6.48e-02   0.6
+  g_core[0].u_axi (accel_axi_master_HBM_ADDR_W32_HBM_DATA_W256_HBM_ID_W4_ID_VALUE0)
+                                       6.25e-02    0.331 1.93e+05    0.394   3.9
+  g_core[0].u_spad (accel_spad_HBM_DATA_W256_SPAD_KB16_3)
+                                       1.62e-02 2.30e-02 2.73e+06 4.19e-02   0.4
+    g_sram.u_sram (accel_sram_1rw_DEPTH512_WIDTH256_3)
+                                       3.24e-03 1.67e-02 2.66e+06 2.26e-02   0.2
+  g_core[0].u_core (accel_core_CORE_ID0_VLEN128_HBM_DATA_W256_NUM_VPUS4_NUM_MXUS4_MAT_DIM16_NUM_TREGS2_NUM_ACCS1_MXU_ROWS4_SPAD_KB16_ICACHE_LINES16)
+                                          0.324    1.637 4.10e+07    2.002  19.6
+    u_mxu (accel_mxu_MAT_DIM16_NUM_TREGS2_NUM_ACCS1_MXU_ROWS4_3)
+                                       3.81e-02    0.294 2.78e+07    0.360   3.5
+    u_vpu (accel_vpu_VLEN128_3)        2.17e-02    0.179 8.55e+06    0.209   2.0
+    u_icache (accel_icache_LINES16_HBM_DATA_W256_3)
+                                       1.41e-02 4.85e-02 2.04e+06 6.47e-02   0.6
+  u_csr (accel_csr_VLEN128_MAT_DIM16_NUM_TREGS2_NUM_ACCS1_MXU_ROWS4_HBM_DATA_W256_ICACHE_LINES16_NUM_CORES4_NUM_VPUS4_NUM_MXUS4_SPAD_KB16)
+                                       6.12e-02    0.302 2.27e+05    0.363   3.6
+1

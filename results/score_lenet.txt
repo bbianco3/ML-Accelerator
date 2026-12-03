@@ -1,0 +1,113 @@
+cd /home/bbianco3/SIGarch/sigarch-ml-accelerator-template/build/runs/v128_m16_t2_a1_r4_d256_i16_c4_s16_p1/lenet && /home/bbianco3/SIGarch/sigarch-ml-accelerator-template/build/sim/v128_m16_t2_a1_r4_d256_i16_c4_s16_p1/simv -no_save +elf=/home/bbianco3/SIGarch/sigarch-ml-accelerator-template/build/sw/lenet/lenet.elf +clk_period_ns=1.2 +link_delay_ns=5 +hbm_rd_latency_ns=100 +hbm_wr_latency_ns=50 +host_ipc=64  -l sim.log
+Chronologic VCS simulator copyright 1991-2024
+Contains Synopsys proprietary information.
+Compiler version W-2024.09_Full64; Runtime version W-2024.09_Full64;  Dec  3 15:58 2026
+[hbm] latency: read 84 cycles, write 42 cycles (clock 1.200 ns)
+[tb] accelerator clock 1.200 ns, host link delay 5.0 ns one way = 5 cycles
+[platform] loaded segment 0x40000000-0x400004bf (HBM)
+[platform] loaded segment 0x80000000-0x8002d2e7 (host RAM)
+[platform] host CPU (RV64G ISS, 2.0 GHz inside the region of interest) reset, entry = 0x80000000
+[tb] config: VLEN=128 MAT_DIM=16 NUM_TREGS=2 NUM_ACCS=1 MXU_ROWS=4 HBM_DATA_W=256 ICACHE_LINES=16 NUM_CORES=4 NUM_VPUS=4 NUM_MXUS=4 FP_PIPE=1 SPAD_KB=16
+[host] accel: VLEN=128 (VLMAX=8) MAT_DIM=16 TREGS=2 ACCS=1 MXU_ROWS=4 HBM_DATA_W=256 ICACHE=16 CORES=4 (VPUs=4 MXUs=4) SPAD=16 KiB
+[host] LeNet-5, pretrained on MNIST: 98.97 % test accuracy (bf16 weights: 98.97 %)
+[host] working memory per core: 15232 bytes + fc1 input 12800 bytes -> scratchpad, fc1 input in HBM (scratchpad: 16384 bytes)
+[host] image : label predicted
+[host]    0  :   7     7 
+[host]    1  :   2     2 
+[host]    2  :   1     1 
+[host]    3  :   0     0 
+[host]    4  :   4     4 
+[host]    5  :   1     1 
+[host]    6  :   4     4 
+[host]    7  :   9     9 
+[host]    8  :   5     5 
+[host]    9  :   9     9 
+[host]   10  :   0     0 
+[host]   11  :   6     6 
+[host]   12  :   9     9 
+[host]   13  :   0     0 
+[host]   14  :   1     1 
+[host]   15  :   5     5 
+[host] logits vs. reference model: within tolerance (largest difference 0.000000); 16 of 16 digits correct
+[host] 16 images on 4 cores: 528149 cycles (33009 per image), 12.61 MACs/cycle
+[host] core 0 time: im2col 34%, conv GEMM 23%, bias/ReLU/pool 16%, fully connected 25%
+[host] lenet: 0 errors
+[platform] ---- region of interest (1 region) ----
+[platform]   time         : 633912.0 ns = 528260 accelerator cycles x 1200 ps
+[platform]   host CPU     : 38 instructions in 68 cycles at 2.0 GHz (CPI 1.79), busy 0.0 % of the time
+[platform]   host events  : 0 L1D misses, 0 L2 misses, 3 branch mispredicts, 9 device register accesses
+[platform]   host energy  : 19021.3 nJ = 4.2 active + 6338.8 idle + 12678.2 leakage (average 30.0 mW)
+[platform]   accelerator energy = its power from 'make synth' x time (see docs/host-model.md)
+ROI_STATS time_ns=633912.0 accel_cycles=528260 host_instr=38 host_cycles=68 host_energy_nj=19021.3
+[tb] host program exited with code 0 at cycle 6666817
+[tb] *** TEST PASSED ***
+$finish called from file "/home/bbianco3/SIGarch/sigarch-ml-accelerator-template/sim/tb/tb_top.sv", line 204.
+[hbm] stats: 4704 read txns (35844 beats), 3648 write txns (3648 beats), 1263744 bytes total
+[hbm] stats: active span 528103 cycles, average 2.39 bytes/cycle (peak 32)
+[core2] cycles per state (not idle: 528133)
+[core2]   S_FETCH              13485    2.6 %
+[core2]   S_FETCH_WAIT         13590    2.6 %
+[core2]   S_EXEC              108097   20.5 %
+[core2]   S_MEM                19438    3.7 %
+[core2]   S_MEM_WAIT           98393   18.6 %
+[core2]   S_MROW               88566   16.8 %
+[core2]   S_MXU_WAIT           74936   14.2 %
+[core2]   S_VWAIT              23428    4.4 %
+[core2]   S_HCPY_RD            24304    4.6 %
+[core2]   S_HCPY_RD_WAIT       24304    4.6 %
+[core2]   S_HCPY_WR            30672    5.8 %
+[core2]   S_HCPY_WR_WAIT        8920    1.7 %
+[core3] cycles per state (not idle: 528149)
+[core3]   S_FETCH              13485    2.6 %
+[core3]   S_FETCH_WAIT         13591    2.6 %
+[core3]   S_EXEC              108097   20.5 %
+[core3]   S_MEM                19438    3.7 %
+[core3]   S_MEM_WAIT           98393   18.6 %
+[core3]   S_MROW               88581   16.8 %
+[core3]   S_MXU_WAIT           74936   14.2 %
+[core3]   S_VWAIT              23428    4.4 %
+[core3]   S_HCPY_RD            24304    4.6 %
+[core3]   S_HCPY_RD_WAIT       24304    4.6 %
+[core3]   S_HCPY_WR            30672    5.8 %
+[core3]   S_HCPY_WR_WAIT        8920    1.7 %
+[core0] cycles per state (not idle: 528101)
+[core0]   S_FETCH              13485    2.6 %
+[core0]   S_FETCH_WAIT         13588    2.6 %
+[core0]   S_EXEC              108097   20.5 %
+[core0]   S_MEM                19438    3.7 %
+[core0]   S_MEM_WAIT           98393   18.6 %
+[core0]   S_MROW               88536   16.8 %
+[core0]   S_MXU_WAIT           74936   14.2 %
+[core0]   S_VWAIT              23428    4.4 %
+[core0]   S_HCPY_RD            24304    4.6 %
+[core0]   S_HCPY_RD_WAIT       24304    4.6 %
+[core0]   S_HCPY_WR            30672    5.8 %
+[core0]   S_HCPY_WR_WAIT        8920    1.7 %
+[core1] cycles per state (not idle: 528117)
+[core1]   S_FETCH              13485    2.6 %
+[core1]   S_FETCH_WAIT         13589    2.6 %
+[core1]   S_EXEC              108097   20.5 %
+[core1]   S_MEM                19438    3.7 %
+[core1]   S_MEM_WAIT           98393   18.6 %
+[core1]   S_MROW               88551   16.8 %
+[core1]   S_MXU_WAIT           74936   14.2 %
+[core1]   S_VWAIT              23428    4.4 %
+[core1]   S_HCPY_RD            24304    4.6 %
+[core1]   S_HCPY_RD_WAIT       24304    4.6 %
+[core1]   S_HCPY_WR            30672    5.8 %
+[core1]   S_HCPY_WR_WAIT        8920    1.7 %
+$finish at simulation time    6666818
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 6666817500 ps
+CPU Time:     32.310 seconds;       Data structure size:   0.4Mb
+Thu Dec  3 15:58:50 2026
+PASS: lenet  (log: /home/bbianco3/SIGarch/sigarch-ml-accelerator-template/build/runs/v128_m16_t2_a1_r4_d256_i16_c4_s16_p1/lenet/sim.log)
+synthesis result in /home/bbianco3/SIGarch/sigarch-ml-accelerator-template/build/synth/asap7_TT_RVT/v128_m16_t2_a1_r4_d256_i16_c4_s16_p1_1.2ns
+  timing : worst slack 0 at 1.2 ns  -> met
+  area   : 178279 um^2, target 200000 um^2 (89 %)  -> ok
+score for /home/bbianco3/SIGarch/sigarch-ml-accelerator-template/build/runs/v128_m16_t2_a1_r4_d256_i16_c4_s16_p1/lenet/sim.log
+  test   : passed
+  time   : 0.6339 ms
+  energy : 0.0255 mJ = host 0.0190 + accelerator 0.0065 (10.21 mW x time)
+  area   : 0.17828 mm^2
+  SCORE  : 0.00182624  (area x energy x time^2 in mm^2 mJ ms^2, lower is better)
